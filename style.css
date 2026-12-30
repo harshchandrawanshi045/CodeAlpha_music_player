@@ -107,8 +107,8 @@ svg.s{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke
 
 @media(max-width:760px){
   .deck{grid-template-columns:1fr}
-  .turntable{border-right:none;border-bottom:1px solid var(--line);padding:28px}
-  .stage{max-width:320px}
+  .turntable{border-right:none;border-bottom:1px solid var(--line);padding:28px 44px 28px 24px}
+  .stage{max-width:270px}
   .panel{padding:28px 22px 22px}
   .controls{gap:12px}
   h1{font-size:1.6rem}

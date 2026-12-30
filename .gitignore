@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python cache (for build-playlist.py)
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+tmp/
+temp/

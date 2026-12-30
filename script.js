@@ -127,9 +127,20 @@
         item.appendChild(remove);
       }
 
+      item.tabIndex = 0;
+      item.setAttribute('role', 'button');
+      item.setAttribute('aria-label', `Play ${song.title || 'Untitled'} by ${song.artist || 'Unknown Artist'}`);
       item.addEventListener('click', () => {
         loadSong(songIndex);
         playSong();
+      });
+      item.addEventListener('keydown', event => {
+        if (event.target !== item) return;
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          loadSong(songIndex);
+          playSong();
+        }
       });
       list.appendChild(item);
     });
